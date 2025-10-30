@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606293851685",
+    "project_id": "compas-ba2e3",
+    "storage_bucket": "compas-ba2e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606293851685:android:cb7fa7117037239b5349cc",
+        "android_client_info": {
+          "package_name": "build.gradle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJVE7iumc23Il3gSJAan7cMt77u-c6VxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
